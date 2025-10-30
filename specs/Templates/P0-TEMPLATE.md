@@ -29,18 +29,26 @@ There's no need to specify a specific solution for the problem, we should stay o
   * Think of customers we need to talk to
   * Think of tangential ideas we need to consider
 
+## How to Use this Template
+### Instructions
+Create a new file in the `specs/00 - Draft` folder with a file of the format P0-Title-of-Project
+Complete the file per the `P0 TEMPLATE` below. 
+
+### Legend
+**Required to fill**
+*Instructions*
+
+### 
 # P0 TEMPLATE
 [Confluence Reference](https://instabug.atlassian.net/wiki/spaces/PR/pages/2593259541/Phase+0+Document+Template)
 
-**Required to fill**
-
-*Instructions*
-
-**Project Name:** [Title]
-
+# **Project Name:** [Title]
 **Initiative Link:** *Name - Bet Category - Appetite*
 
+## Overview
 * **High Level description:** *A short description of the high-level opportunity you’re looking into. E.g. for APM Debugging info it would be something like "Provide a way for users to see deeper-level info about problematic areas in the app, to help them with troubleshooting."*  
+
+## Problems
 * **Problem breakdown:** *Breakdown the opportunity you described into a list of separate broad customer problems we will need to solve for. E.g. For APM it would be: (1) Capture overall app quality, (2) Capture UI inefficiency, (3) Capture network URLs, (4) \[this was later descoped from MVP but should be included in a list like this\] Alert customers of meaningful changes in app quality.*
 * **Problem #1:** *Refers to the first problem you described in the breakdown above*  
   * **Problem statement:** *Describe the problem from the customer’s point of view, coupled with customer anecdotes if applicable*  
@@ -57,4 +65,5 @@ There's no need to specify a specific solution for the problem, we should stay o
 
 **Repeat the “Problem #1” section above for each remaining problem listed in your initial breakdown (i.e. Problem #2 *problem statement - high level solution*, etc)**
 
+## Next Steps
 * **Recommended Problems to focus on:** *Based on the high level analysis you provided about each problem, which problems do you recommend we address and why*
