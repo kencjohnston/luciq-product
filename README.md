@@ -8,7 +8,7 @@ This repository hosts all the Product Review documents for the Luciq Product and
 ### Helpful Settings
 
 #### Make Markdown Files Automatically Open Rendered
-* In the UI search for `Editor Associations` in VSCode Settings (Cursor > Settings > VS Code Settings) and add an association for item = `*.md` and value = `vscode.markdown.preview.editor`. 
+* In the UI search for "Editor Associations" in VSCode Settings (Cursor > Settings > VS Code Settings) and add an association for item = `*.md` and value = `vscode.markdown.preview.editor`. 
 * In your `settings.json` you can add
 ```
 "workbench.editorAssociations": {"*.md": "vscode.markdown.preview.editor"}
