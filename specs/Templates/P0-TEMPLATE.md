@@ -30,6 +30,7 @@ There's no need to specify a specific solution for the problem, we should stay o
   * Think of tangential ideas we need to consider
 
 # P0 TEMPLATE
+[Confluence Reference](https://instabug.atlassian.net/wiki/spaces/PR/pages/2593259541/Phase+0+Document+Template)
 
 **Required to fill**
 
