@@ -38,7 +38,6 @@ Complete the file per the `P0 TEMPLATE` below.
 **Required to fill**
 *Instructions*
 
-### 
 # P0 TEMPLATE
 [Confluence Reference](https://instabug.atlassian.net/wiki/spaces/PR/pages/2593259541/Phase+0+Document+Template)
 

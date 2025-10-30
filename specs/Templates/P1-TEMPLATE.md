@@ -17,5 +17,14 @@
   * Alignment between Product, Design, Eng and GTM
   * Agreement to proceed
 
+## How to Use this Template
+### Instructions
+Create a new file in the `specs/00 - Draft` folder with a file of the format P1-Title-of-Project
+Complete the file per the `P1 TEMPLATE` below. 
+
+### Legend
+**Required to fill**
+*Instructions*
+
 # P1 TEMPLATE
 [Confluence Reference]()
