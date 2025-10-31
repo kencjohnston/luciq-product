@@ -1,5 +1,5 @@
 ## Intent
-This repository hosts all the Product Review documents for the Luciq Product and Design Team.
+This repository is a playground for cursor driven PM workflows for the Luciq PM team. 
 
 # Setup
 
