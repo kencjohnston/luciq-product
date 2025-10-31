@@ -6,3 +6,6 @@ specs/00 - Draft/*
 research/*
 !research/.gitkeep
 
+# Ignore all files in initiatives folder (but keep the folder via .gitkeep)
+initiatives/*
+!initiatives/.gitkeep
