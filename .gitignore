@@ -1,0 +1,8 @@
+# Ignore all files in specs/00 - Draft folder (but keep the folder via .gitkeep)
+specs/00 - Draft/*
+!specs/00 - Draft/.gitkeep
+
+# Ignore all files in research folder (but keep the folder via .gitkeep)
+research/*
+!research/.gitkeep
+
