@@ -1,6 +1,11 @@
 ## Intent
 This repository is a playground for cursor driven PM workflows for the Luciq PM team. 
 
+# Actions
+Right now this repo contains two basic Cursor commands.
+* Research Topic - `/research-draft` - [Details](/.cursor/commands/research-draft.md)
+* Review Product Review Comments - `/product-review-comments-check` - [Details](/.cursor/commands/product-review-comments-check.md) 
+  
 # Setup
 
 ## Cursor Setup
